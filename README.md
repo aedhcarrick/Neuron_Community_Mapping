@@ -21,3 +21,8 @@ https://huggingface.co/datasets/Post-training-Data-Flywheel/AutoIF-instruct-61k-
 https://huggingface.co/datasets/Modotte/MathX-5M
 
 https://huggingface.co/datasets/agentlans/text-to-json
+
+## HuggingFace Repo
+
+https://huggingface.co/aedh/llama3.1-instruct-dataset-loras
+
