@@ -8,7 +8,7 @@ We study the MLP intermediate neurons of `meta-llama/Llama-3.1-8B-Instruct` unde
 
 ## Experimental setup
 
-- **Base model:** [`meta-llama/Llama-3.1-8B-Instruct`](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- **Base model:** [`unsloth/Meta-Llama-3.1-8B-Instruct`](https://huggingface.co/unsloth/Meta-Llama-3.1-8B-Instruct)
 - **Architecture:** 32 transformer blocks; hidden size 4,096; MLP intermediate width 14,336. This gives 458,752 block-local MLP neuron positions.
 - **Adapters:** Eight dataset-specific, 20-step LoRA adapters, stored in [`aedh/llama3.1-instruct-dataset-loras`](https://huggingface.co/aedh/llama3.1-instruct-dataset-loras). The inspected adapters use rank 16 and alpha 32.
 - **Training configuration in the notebook:** 4-bit NF4 QLoRA, maximum sequence length 1,024, effective batch size 8, learning rate `2e-4`, and LoRA targets in attention (`q/k/v/o_proj`) and MLP (`gate/up/down_proj`) projections.
